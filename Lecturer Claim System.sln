@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lecturer Claim System", "Lecturer Claim System\Lecturer Claim System.csproj", "{4C627E9F-F02A-45BC-A23C-A2085B2FBD96}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4C627E9F-F02A-45BC-A23C-A2085B2FBD96}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4C627E9F-F02A-45BC-A23C-A2085B2FBD96}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4C627E9F-F02A-45BC-A23C-A2085B2FBD96}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4C627E9F-F02A-45BC-A23C-A2085B2FBD96}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0DD39659-9B10-4680-B574-F4700AED06AB}
+	EndGlobalSection
+EndGlobal
